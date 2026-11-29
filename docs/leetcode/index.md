@@ -43,4 +43,6 @@ description: 按解题模式组织的 LeetCode 题解与数据结构笔记。
 
 还不确定阅读顺序？查看[算法学习路线](../learning-paths.md)。
 
+## 算法面试专题
 
+[算法面试专题](interview/index.md)包含逐题思路、相似题对比和按题型整理的 C++ 参考实现。
