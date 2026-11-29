@@ -84,10 +84,33 @@ plugins:
 nav:
   - 首页: index.md
   - 学习路线: learning-paths.md
-  - 后端: Backend/index.md
+  - 后端:
+    - Backend/index.md
+    - 面试笔记:
+      - Backend/interview/index.md
+      - MySQL: Backend/interview/mysql.md
+      - Redis: Backend/interview/redis.md
+      - 计算机网络: Backend/interview/computer-networks.md
   - Agent: Agent/index.md
   - LeetCode:
     - 介绍: leetcode/index.md
+    - 面试专题:
+      - leetcode/interview/index.md
+      - 算法横向对比: leetcode/interview/review.md
+      - 分类题解:
+        - 链表: leetcode/interview/solutions/linked-lists.md
+        - 二分查找: leetcode/interview/solutions/binary-search.md
+        - 二叉树: leetcode/interview/solutions/binary-trees.md
+        - 堆、栈、队列: leetcode/interview/solutions/heaps-stacks-queues.md
+        - 哈希: leetcode/interview/solutions/hashing.md
+        - 递归与回溯: leetcode/interview/solutions/backtracking.md
+        - 动态规划: leetcode/interview/solutions/dynamic-programming.md
+        - 字符串: leetcode/interview/solutions/strings.md
+        - 双指针与滑动窗口: leetcode/interview/solutions/two-pointers.md
+        - 贪心: leetcode/interview/solutions/greedy.md
+        - 模拟: leetcode/interview/solutions/simulation.md
+        - 缓存结构与系统设计: leetcode/interview/solutions/cache-design.md
+        - 线程安全链表: leetcode/interview/solutions/thread-safe-list.md
     - 哈希:
       - 0001.两数之和: leetcode/哈希/0001.两数之和.md
       - 0049.字母异位词分组: leetcode/哈希/0049. 字母异位词分组.md

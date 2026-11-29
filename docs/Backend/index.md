@@ -32,3 +32,6 @@ Agent 服务需要后端提供模型网关、任务队列、会话状态、记�
 
 [查看 Agent 学习路线 :material-arrow-right:](../Agent/index.md){ .md-button .md-button--primary }
 
+## 面试复习
+
+[后端面试笔记](interview/index.md)整理了 MySQL、Redis 和计算机网络的常见考点。
