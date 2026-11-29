@@ -1,5 +1,13 @@
 # changelog
 
+## 2026-11-29
+
+### 后端与算法面试笔记
+
+- 新增[后端面试笔记](../Backend/interview/index.md)，按 MySQL、Redis 和计算机网络整理常见考点。
+- 新增[算法面试专题](../leetcode/interview/index.md)，将 C++ 题解拆成 13 个分类页面，并与[算法横向对比](../leetcode/interview/review.md)互相链接，方便在思路和实现之间切换。
+- 将 35 张配图迁入站点，并修复横向对比表格的网页显示。
+
 ## 2026-10-04
 
 ### 首页与视觉
