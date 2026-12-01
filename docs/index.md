@@ -11,33 +11,50 @@ hide:
 <section class="blog-hero" markdown="1">
 <div class="hero-copy" markdown="1">
 
-<p class="eyebrow">MU TIANYU / BACKEND & AI AGENT</p>
+<div class="author-line"><img src="assets/profile/avatar.webp" width="48" height="48" alt=""><span><strong>穆天宇</strong><span>后端工程 · AI Agent</span></span></div>
 
 # 把智能体，<br>做成可靠系统。
 
-<p class="hero-intro">你好，我是穆天宇，桂林电子科技大学计算机科学与技术专业本科生。聚焦后端工程与 AI Agent，关注 LLM、RAG、多模态 AIGC 及其在真实业务中的工程化落地。</p>
+<p class="hero-intro">我在桂林电子科技大学学习计算机科学与技术，记录后端工程、LLM、RAG 和多模态应用的实践。</p>
 
 <div class="hero-actions" markdown="1">
 
-[查看我的经历 :material-arrow-down:](#experience){ .blog-button }
-[Agent 学习路线 :material-arrow-top-right:](Agent/index.md){ .blog-button .blog-button-secondary }
+[浏览学习笔记](#notebooks){ .blog-button }
+[查看我的经历](#experience){ .blog-button .blog-button-secondary }
 
 </div>
-
-<p class="hero-note">FastAPI · RAG · Multi-Agent · Docker · AIGC</p>
-
 </div>
-<div class="hero-art hero-profile">
-<div class="art-grid"></div>
-<img class="hero-avatar" src="assets/profile/avatar.webp" alt="穆天宇的头像">
-<div class="profile-card"><strong>穆天宇 · MU-ty</strong><span>Backend / AI Agent Engineer</span></div>
-<span class="art-label label-one">GUET · COMPUTER SCIENCE</span>
-<span class="art-label label-two">BUILD · EVALUATE · SHIP</span>
-<span class="art-spark spark-one"></span><span class="art-spark spark-two"></span>
-</div>
+<aside class="interview-shelf" markdown="1">
+
+## 面试笔记
+
+[<strong>后端面试笔记</strong><span>MySQL、Redis 与计算机网络</span>](Backend/interview/index.md){ .shelf-entry }
+
+[<strong>算法面试专题</strong><span>13 类 C++ 题解与实现</span>](leetcode/interview/index.md){ .shelf-entry }
+
+[<strong>算法横向对比</strong><span>按题型比较解法、复杂度和易错点</span>](leetcode/interview/review.md){ .shelf-entry }
+
+</aside>
 </section>
 
-<div class="home-strip"><span>不止记住答案，更要理解为什么。</span><span>ALGORITHMS &nbsp; / &nbsp; AI &nbsp; / &nbsp; NOTES</span></div>
+<section class="home-section notebook-section" id="notebooks" markdown="1">
+<div class="section-heading" markdown="1">
+
+## 学习笔记
+
+[查看学习路线](learning-paths.md){ .text-link }
+
+</div>
+<div class="notebook-grid" markdown="1">
+
+[:material-server-outline: <strong>后端工程</strong><span>数据库、缓存与服务可靠性</span>](Backend/index.md){ .notebook-link }
+
+[:material-robot-outline: <strong>AI Agent</strong><span>工具调用、RAG 与系统评估</span>](Agent/index.md){ .notebook-link }
+
+[:material-source-branch: <strong>算法与数据结构</strong><span>按问题特征查找题解与模板</span>](leetcode/index.md){ .notebook-link }
+
+</div>
+</section>
 
 <section class="growth-spotlight" markdown="1">
 
@@ -50,7 +67,6 @@ hide:
 <p>一个持续更新的个人成长档案，集中记录实习收获、人脉图谱、LeetCode Hot 100、计算机基础、随手记与面试复盘。每一次输入，都沉淀为下一次出发可以复用的经验。</p>
 
 [进入成长坐标 :material-arrow-top-right:](https://internship-growth-journal.mut520854.chatgpt.site/){ .md-button .md-button--primary }
-[看看 Hot 100](https://internship-growth-journal.mut520854.chatgpt.site/){ .growth-secondary }
 
 </div>
 
@@ -135,52 +151,34 @@ hide:
 
 <div class="project-grid" markdown="1">
 
-[<span class="project-topline"><span class="project-number">01</span><span class="project-status">FEATURED</span></span><span class="project-name">Free Canvas</span><span class="project-description">基于 React、TypeScript 与 Pixi.js 的高性能在线画布编辑器，支持流程图、UML 和思维导图等大规模节点场景。</span><span class="project-meta"><span>TypeScript · Pixi.js</span><span>★ 9 · Fork 2</span></span><span class="project-open">查看项目 ↗</span>](https://github.com/MU-ty/free-canvas){ .project-card .project-featured }
+[<span class="project-name">Free Canvas</span><span class="project-description">基于 React、TypeScript 与 Pixi.js 的高性能在线画布编辑器，支持流程图、UML 和思维导图等大规模节点场景。</span><span class="project-meta"><span>TypeScript · Pixi.js</span><span>★ 9 · Fork 2</span></span>](https://github.com/MU-ty/free-canvas){ .project-card .project-featured }
 
-[<span class="project-topline"><span class="project-number">02</span><span class="project-status">FEATURED</span></span><span class="project-name">Tiny Redis Blog</span><span class="project-description">Spring Boot、MySQL 与 Redis 构建的全栈博客，并包含使用 C++20 实现的 RESP2 Redis 学习服务器。</span><span class="project-meta"><span>C++20 · Spring Boot</span><span>MIT License</span></span><span class="project-open">查看项目 ↗</span>](https://github.com/MU-ty/tiny-redis-blog){ .project-card .project-featured }
-
-[<span class="project-topline"><span class="project-number">03</span><span class="project-icon">:material-castle:</span></span><span class="project-name">Minecraft Guilin City Walk</span><span class="project-description">把桂林山水、城市漫步与 Minecraft 像素艺术融合在一起的互动导览网站。</span><span class="project-meta"><span>JavaScript</span><span>★ 5 · Fork 3</span></span>](https://github.com/MU-ty/Minecraft-Guilin-City-Walk-TRAE){ .project-card }
-
-[<span class="project-topline"><span class="project-number">04</span><span class="project-icon">:material-robot-outline:</span></span><span class="project-name">AI Office Assistant</span><span class="project-description">面向办公场景的 AI 助手实践，探索知识组织、智能处理与现代 Web 交互。</span><span class="project-meta"><span>TypeScript</span><span>★ 3</span></span>](https://github.com/MU-ty/AI-Office-Assistant){ .project-card }
-
-[<span class="project-topline"><span class="project-number">05</span><span class="project-icon">:material-file-account-outline:</span></span><span class="project-name">Resume Analyzer</span><span class="project-description">分析简历与岗位的匹配程度，帮助快速识别能力关键词与需要补充的内容。</span><span class="project-meta"><span>Python</span><span>★ 4</span></span>](https://github.com/MU-ty/resume_analyzer){ .project-card }
-
-[<span class="project-topline"><span class="project-number">06</span><span class="project-icon">:material-lightbulb-on-outline:</span></span><span class="project-name">ExpoMind</span><span class="project-description">围绕信息理解与智能应用展开的 Python 项目，把新的想法快速做成可验证原型。</span><span class="project-meta"><span>Python</span><span>★ 3 · Fork 1</span></span>](https://github.com/MU-ty/ExpoMind){ .project-card }
-
-[<span class="project-topline"><span class="project-number">07</span><span class="project-icon">:material-desktop-classic:</span></span><span class="project-name">AIQt</span><span class="project-description">使用 Qt 构建的大模型桌面应用实验，主要围绕 Ollama 的本地模型调用与交互。</span><span class="project-meta"><span>Qt · Ollama</span><span>★ 1</span></span>](https://github.com/MU-ty/AIQt){ .project-card }
-
-[<span class="project-topline"><span class="project-number">08</span><span class="project-icon">:material-school-outline:</span></span><span class="project-name">CS Study</span><span class="project-description">面向计算机科学自学的知识网站，将课程、资料与阶段性学习成果组织起来。</span><span class="project-meta"><span>HTML</span><span>在线站点</span></span>](https://github.com/MU-ty/cs-study){ .project-card }
-
-[<span class="project-topline"><span class="project-number">09</span><span class="project-icon">:material-language-cpp:</span></span><span class="project-name">C++ Study</span><span class="project-description">记录 C++ 语言学习过程中的语法、练习与基础编程实验。</span><span class="project-meta"><span>C++</span><span>★ 2</span></span>](https://github.com/MU-ty/Cpp-study){ .project-card }
-
-[<span class="project-topline"><span class="project-number">10</span><span class="project-icon">:material-language-c:</span></span><span class="project-name">C Language Study</span><span class="project-description">从基础语法开始整理 C 语言练习，持续积累底层编程能力。</span><span class="project-meta"><span>C</span><span>学习记录</span></span>](https://github.com/MU-ty/C-language-study){ .project-card }
-
-</div>
-</section>
-
-<section class="home-section" markdown="1">
-<div class="section-heading" markdown="1">
-
-<div markdown="1">
-
-<p class="eyebrow">EXPLORE THE NOTEBOOK</p>
-
-## 从一个感兴趣的方向开始
+[<span class="project-name">Tiny Redis Blog</span><span class="project-description">Spring Boot、MySQL 与 Redis 构建的全栈博客，并包含使用 C++20 实现的 RESP2 Redis 学习服务器。</span><span class="project-meta"><span>C++20 · Spring Boot</span><span>MIT License</span></span>](https://github.com/MU-ty/tiny-redis-blog){ .project-card .project-featured }
 
 </div>
 
-[查看学习路线 :material-arrow-right:](learning-paths.md){ .text-link }
+<details class="project-archive" markdown="1">
+<summary>更多项目（8 个）</summary>
+<div class="project-grid" markdown="1">
+
+[<span class="project-name">Minecraft Guilin City Walk</span><span class="project-description">把桂林山水、城市漫步与 Minecraft 像素艺术融合在一起的互动导览网站。</span><span class="project-meta"><span>JavaScript</span><span>★ 5 · Fork 3</span></span>](https://github.com/MU-ty/Minecraft-Guilin-City-Walk-TRAE){ .project-card }
+
+[<span class="project-name">AI Office Assistant</span><span class="project-description">面向办公场景的 AI 助手实践，探索知识组织、智能处理与现代 Web 交互。</span><span class="project-meta"><span>TypeScript</span><span>★ 3</span></span>](https://github.com/MU-ty/AI-Office-Assistant){ .project-card }
+
+[<span class="project-name">Resume Analyzer</span><span class="project-description">分析简历与岗位的匹配程度，帮助快速识别能力关键词与需要补充的内容。</span><span class="project-meta"><span>Python</span><span>★ 4</span></span>](https://github.com/MU-ty/resume_analyzer){ .project-card }
+
+[<span class="project-name">ExpoMind</span><span class="project-description">围绕信息理解与智能应用展开的 Python 项目，把新的想法快速做成可验证原型。</span><span class="project-meta"><span>Python</span><span>★ 3 · Fork 1</span></span>](https://github.com/MU-ty/ExpoMind){ .project-card }
+
+[<span class="project-name">AIQt</span><span class="project-description">使用 Qt 构建的大模型桌面应用实验，主要围绕 Ollama 的本地模型调用与交互。</span><span class="project-meta"><span>Qt · Ollama</span><span>★ 1</span></span>](https://github.com/MU-ty/AIQt){ .project-card }
+
+[<span class="project-name">CS Study</span><span class="project-description">面向计算机科学自学的知识网站，将课程、资料与阶段性学习成果组织起来。</span><span class="project-meta"><span>HTML</span><span>在线站点</span></span>](https://github.com/MU-ty/cs-study){ .project-card }
+
+[<span class="project-name">C++ Study</span><span class="project-description">记录 C++ 语言学习过程中的语法、练习与基础编程实验。</span><span class="project-meta"><span>C++</span><span>★ 2</span></span>](https://github.com/MU-ty/Cpp-study){ .project-card }
+
+[<span class="project-name">C Language Study</span><span class="project-description">从基础语法开始整理 C 语言练习，持续积累底层编程能力。</span><span class="project-meta"><span>C</span><span>学习记录</span></span>](https://github.com/MU-ty/C-language-study){ .project-card }
 
 </div>
-<div class="topic-grid" markdown="1">
-
-[<span class="topic-icon">:material-server:</span><span class="card-index">01</span><span class="card-title">后端工程</span><span class="card-desc">从 HTTP、数据库和缓存出发，逐步掌握异步任务、可靠性、可观测性与服务部署。</span><span class="card-tags">API · MySQL · Redis · CI/CD</span><span class="card-link">进入后端路线 <span>↗</span></span>](<Backend/index.md>){ .topic-card }
-
-[<span class="topic-icon">:material-robot-outline:</span><span class="card-index">02</span><span class="card-title">AI Agent</span><span class="card-desc">围绕工具调用、上下文工程、RAG、Runtime 与评估，构建可以稳定完成任务的 Agent 系统。</span><span class="card-tags">Tools · MCP · RAG · Eval</span><span class="card-link">进入 Agent 路线 <span>↗</span></span>](<Agent/index.md>){ .topic-card }
-
-[<span class="topic-icon">:material-map-outline:</span><span class="card-index">03</span><span class="card-title">有方向地学习</span><span class="card-desc">不知道先读哪一篇？按基础、专题和实践三个阶段，找到适合自己的起点。</span><span class="card-tags">阅读顺序 · 练习建议 · 复盘清单</span><span class="card-link">选择学习路线 <span>↗</span></span>](<learning-paths.md>){ .topic-card .topic-card-accent }
-
-</div>
+</details>
 </section>
 
 <section class="home-section" markdown="1">
